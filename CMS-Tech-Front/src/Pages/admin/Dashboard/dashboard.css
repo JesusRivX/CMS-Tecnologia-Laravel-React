@@ -1,0 +1,95 @@
+.dashGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.dashCard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+}
+
+.dashCard__title {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 800;
+}
+
+.dashCard__value {
+    font-size: 28px;
+    font-weight: 900;
+    margin-top: 8px;
+    color: var(--text);
+}
+
+.dashCard__hint {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.dashPanels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+}
+
+.panel h3 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 900;
+    color: var(--text);
+}
+
+.quickActions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.simpleTable {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.simpleRow {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr .7fr;
+    gap: 10px;
+    padding: 12px 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #FAFAFB;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.simpleHead {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-weight: 900;
+}
+
+@media (max-width: 1100px) {
+    .dashGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashPanels {
+        grid-template-columns: 1fr;
+    }
+}
